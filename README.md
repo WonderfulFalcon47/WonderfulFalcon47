@@ -1,16 +1,16 @@
-## Hi there 👋
+# Sup, I'm WonderfulFalcon47
 
-<!--
-**WonderfulFalcon47/WonderfulFalcon47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer who loves film photography and 3D printing
 
-Here are some ideas to get you started:
+> Sup! Exploring compilers and runtimes. Mostly Elixir. Enjoys dogs and martial arts. Conversational English.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Into films and indie music. Always up for a good book recommendation.
+
+**What are you working on right now?**
+Building a side project that keeps growing; Learning Python and JavaScript.
+
+**What do you do?**
+I'm a hobbyist developer. Keep it simple. Based in Turin Italy.
+
+_Thanks for reading — feel free to look around._
